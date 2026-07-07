@@ -1,0 +1,21 @@
+{
+  "name": "Chorum Meenum",
+  "short_name": "Chorum Meenum",
+  "description": "Authentic Kerala Meals. Fresh Daily Catch. Served With Tradition.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}

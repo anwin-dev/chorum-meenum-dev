@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chorum-meenum.com/sitemap.xml

@@ -1,0 +1,17 @@
+{
+  "name": "Chorum Meenum",
+  "short_name": "Chorum Meenum",
+  "description": "Premium animated experiences built with modern web technology.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
