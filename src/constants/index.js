@@ -10,9 +10,18 @@ export const ROUTES = {
   VISIT_US: '/visit-us',
   CONTACT: '/contact',
 }
-
 export const SITE = {
   name: 'Chorum Meenum',
+  malayalamName: {
+    top: 'ചോറും',
+    bottom: 'മീനും',
+  },
+
+  colors: {
+    topText: '#EADB21',      // Yellow
+    bottomText: '#2CE314',   // Green
+  },
+
   tagline: 'Authentic Kerala Meals. Fresh Daily Catch. Served With Tradition.',
   description:
     'Experience authentic Kerala cuisine with fresh daily catch, traditional recipes, and the warmth of an open kitchen in Chembikkal, Manjadi.',
@@ -32,4 +41,4 @@ export const SITE = {
     weekend: '11:00 AM — 11:00 PM',
   },
   year: new Date().getFullYear(),
-}
+};

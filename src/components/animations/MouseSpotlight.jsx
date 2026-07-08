@@ -26,7 +26,7 @@ export default function MouseSpotlight({ className }) {
       )}
       style={{
         background:
-          'radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(214,167,78,0.08), transparent 60%)',
+          'radial-gradient(600px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(234,219,33,0.09), transparent 60%)',
       }}
     />
   )

@@ -8,10 +8,11 @@ const PARTICLES = Array.from({ length: 20 }, (_, i) => ({
   size: 1 + (i % 2),
   dur: 9 + (i % 5),
   delay: i * 0.45,
+  brand: i % 2 === 0 ? 'primary' : 'secondary',
 }))
 
 /**
- * Ambient overlay effects — particles, fog, steam, golden light.
+ * Ambient overlay effects — particles, fog, steam, brand light.
  * Sits above the video + gradients, below typography.
  */
 export default function HeroEffects() {
@@ -48,21 +49,22 @@ export default function HeroEffects() {
 
   return (
     <div ref={rootRef} className="pointer-events-none absolute inset-0 z-[4] overflow-hidden">
-      <div className="hero-fx-orb absolute -left-[8%] top-[18%] h-[50vh] w-[50vh] rounded-full bg-[radial-gradient(circle,rgba(214,167,78,0.1)_0%,transparent_70%)]" />
-      <div className="hero-fx-orb-2 absolute -right-[6%] bottom-[12%] h-[40vh] w-[40vh] rounded-full bg-[radial-gradient(circle,rgba(107,68,35,0.08)_0%,transparent_70%)]" />
+      <div className="hero-fx-orb absolute -left-[8%] top-[18%] h-[50vh] w-[50vh] rounded-full bg-[radial-gradient(circle,rgba(234,219,33,0.12)_0%,transparent_70%)]" />
+      <div className="hero-fx-orb-2 absolute -right-[6%] bottom-[12%] h-[40vh] w-[40vh] rounded-full bg-[radial-gradient(circle,rgba(44,227,20,0.1)_0%,transparent_70%)]" />
 
-      <div className="hero-fx-fog absolute inset-0 bg-[radial-gradient(ellipse_at_50%_90%,rgba(214,167,78,0.05)_0%,transparent_50%)]" />
+      <div className="hero-fx-fog absolute inset-0 bg-[radial-gradient(ellipse_at_50%_90%,rgba(234,219,33,0.05)_0%,transparent_50%)]" />
 
       {PARTICLES.map((p) => (
         <span
           key={p.id}
-          className="absolute rounded-full bg-[var(--color-secondary)] animate-float"
+          className="absolute rounded-full animate-float"
           style={{
             left: `${p.x}%`,
             top: `${p.y}%`,
             width: p.size,
             height: p.size,
-            opacity: 0.18,
+            opacity: 0.22,
+            background: p.brand === 'primary' ? 'var(--color-primary)' : 'var(--color-secondary)',
             animationDuration: `${p.dur}s`,
             animationDelay: `${p.delay}s`,
           }}

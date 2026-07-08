@@ -50,7 +50,7 @@ export default function KeralaSadya() {
         <div className="flex h-full items-center justify-center">
           <div
             ref={leafRef}
-            className="relative aspect-[3/4] w-[min(90vw,500px)] rounded-[50%] bg-gradient-to-br from-[var(--color-leaf)]/30 via-[var(--color-leaf)]/10 to-[var(--color-coconut)]/20 opacity-0 shadow-[0_0_100px_rgba(82,109,56,0.2)]"
+            className="relative aspect-[3/4] w-[min(90vw,500px)] rounded-[50%] bg-gradient-to-br from-[var(--color-secondary)]/30 via-[var(--color-secondary)]/10 to-[var(--color-primary)]/15 opacity-0 shadow-[0_0_100px_rgba(44,227,20,0.2)]"
             style={{ borderRadius: '50% 50% 45% 55% / 55% 45% 55% 45%' }}
           >
             {SADYA_ITEMS.map((item, i) => (
@@ -65,7 +65,7 @@ export default function KeralaSadya() {
               >
                 <div className="group flex flex-col items-center">
                   <div className="h-3 w-3 rounded-full bg-[var(--color-accent)] golden-glow transition-transform group-hover:scale-150" />
-                  <span className="mt-1 whitespace-nowrap text-[10px] font-medium uppercase tracking-wider text-[var(--color-secondary)] opacity-0 transition-opacity group-hover:opacity-100">
+                  <span className="mt-1 whitespace-nowrap text-[10px] font-medium uppercase tracking-wider text-[var(--color-cream)] opacity-0 transition-opacity group-hover:opacity-100">
                     {item.name}
                   </span>
                 </div>

@@ -45,7 +45,7 @@ export default function SignatureSeafood() {
             >
               <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
                 <LazyImage src={item.image} alt={item.name} />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#050505]/50 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-background)]/50 to-transparent" />
               </div>
               <div>
                 <p className="text-xs font-medium uppercase tracking-[0.2em] text-[var(--color-accent)]">

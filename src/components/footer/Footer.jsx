@@ -2,18 +2,19 @@ import { Link } from 'react-router-dom'
 import { FOOTER_LINKS } from '@/data/navigation'
 import { SITE, ROUTES } from '@/constants'
 import MagneticButton from '@/components/animations/MagneticButton'
+import BrandLogo from '@/components/common/BrandLogo'
 
 export default function Footer() {
   return (
     <footer className="relative border-t border-[var(--color-border)] bg-[var(--color-surface)]">
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(214,167,78,0.05)_0%,transparent_60%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(234,219,33,0.05)_0%,transparent_60%)]" />
 
       <div className="container-custom relative section-padding">
         <div className="grid gap-16 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-1">
-            <p className="font-display text-2xl font-semibold">{SITE.name}</p>
+            <BrandLogo as="p" className="text-2xl font-semibold" />
             <p className="mt-3 text-sm leading-relaxed text-[var(--color-muted)]">{SITE.tagline}</p>
-            <p className="mt-4 text-sm text-[var(--color-secondary)]/70">{SITE.address.full}</p>
+            <p className="mt-4 text-sm text-[var(--color-cream)]/70">{SITE.address.full}</p>
           </div>
 
           <div>

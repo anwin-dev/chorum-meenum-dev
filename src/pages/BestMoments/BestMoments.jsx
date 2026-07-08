@@ -58,7 +58,7 @@ export default function BestMoments() {
                     alt={item.caption}
                     className="transition-transform duration-700 group-hover:scale-110"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/20 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-background)] via-[var(--color-background)]/20 to-transparent" />
                   <p className="absolute bottom-0 left-0 right-0 p-6 font-display text-lg font-medium translate-y-4 opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
                     {item.caption}
                   </p>

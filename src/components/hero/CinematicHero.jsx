@@ -66,7 +66,7 @@ export default function CinematicHero() {
     <section
       ref={sectionRef}
       className="relative h-[100svh] min-h-[600px] w-full overflow-hidden"
-      style={{ background: '#0a0806' }}
+      style={{ background: 'var(--color-background)' }}
       aria-label="Chorum Meenum — Premium Kerala dining"
     >
       {/* Layer 1 — Cinematic video */}
@@ -79,18 +79,18 @@ export default function CinematicHero() {
         className="pointer-events-none absolute inset-0 z-[1]"
         style={{
           background:
-            'linear-gradient(180deg, rgba(5,4,3,0.55) 0%, rgba(5,4,3,0.35) 45%, rgba(5,4,3,0.72) 100%)',
+            'linear-gradient(180deg, var(--overlay-medium) 0%, var(--overlay-light) 45%, var(--overlay-dark) 100%)',
         }}
       />
 
-      {/* Layer 3 — Warm golden gradient */}
+      {/* Layer 3 — Brand yellow + green ambience */}
       <div
         ref={goldenLayerRef}
         className="pointer-events-none absolute inset-0 z-[2] opacity-40"
         style={{
           background: `
-            radial-gradient(ellipse at 50% 20%, rgba(214,167,78,0.18) 0%, transparent 50%),
-            radial-gradient(ellipse at 80% 80%, rgba(107,68,35,0.12) 0%, transparent 45%)
+            radial-gradient(ellipse at 50% 20%, rgba(234,219,33,0.18) 0%, transparent 50%),
+            radial-gradient(ellipse at 80% 80%, rgba(44,227,20,0.12) 0%, transparent 45%)
           `,
         }}
       />
@@ -103,7 +103,7 @@ export default function CinematicHero() {
         className="pointer-events-none absolute inset-0 z-[5]"
         style={{
           background:
-            'radial-gradient(ellipse at center, transparent 35%, rgba(5,4,3,0.65) 100%)',
+            'radial-gradient(ellipse at center, transparent 35%, var(--overlay-dark) 100%)',
         }}
       />
 
@@ -115,24 +115,25 @@ export default function CinematicHero() {
         <div className="container-custom text-center">
           <div
             ref={logoRef}
-            className="mx-auto mb-6 flex h-12 w-12 items-center justify-center rounded-full border border-[var(--color-accent)]/30 opacity-0 md:mb-8 md:h-14 md:w-14"
-            style={{ boxShadow: '0 0 32px rgba(214,167,78,0.15)' }}
+            className="mx-auto mb-6 flex h-12 w-12 items-center justify-center rounded-full border border-[var(--color-primary)]/30 opacity-0 md:mb-8 md:h-14 md:w-14"
+            style={{ boxShadow: '0 0 32px var(--glow-primary)' }}
           >
-            <span className="font-display text-base font-semibold tracking-widest text-[var(--color-accent)] md:text-lg">
+            <span className="font-display text-base font-semibold tracking-widest text-[var(--color-primary)] md:text-lg">
               CM
             </span>
           </div>
 
-          <h1 className="font-display text-[clamp(2.5rem,9vw,5.5rem)] font-semibold leading-[0.95] tracking-[-0.02em] text-[var(--color-foreground)]">
-            {BRAND_WORDS.map((word, i) => (
+          <h1 className="font-malayalam text-[clamp(2.5rem,9vw,5.5rem)] font-semibold leading-[0.95] tracking-[-0.02em]">
+            {BRAND_WORDS.map(({ text, color }, i) => (
               <span
-                key={word}
+                key={text}
                 ref={(el) => {
                   brandWordRefs.current[i] = el
                 }}
-                className="mr-[0.3em] inline-block opacity-0 will-change-transform"
+                className="mr-[0.28em] inline-block opacity-0 will-change-transform"
+                style={{ color }}
               >
-                {word}
+                {text}
               </span>
             ))}
           </h1>
@@ -144,7 +145,7 @@ export default function CinematicHero() {
                 ref={(el) => {
                   taglineRefs.current[i] = el
                 }}
-                className="text-sm font-medium tracking-[0.12em] text-[var(--color-secondary)] opacity-0 md:text-base"
+                className="text-sm font-medium tracking-[0.12em] text-[var(--color-cream)] opacity-0 md:text-base"
               >
                 {line}
               </p>
@@ -186,7 +187,7 @@ export default function CinematicHero() {
           Scroll
         </span>
         <div className="relative h-9 w-px overflow-hidden bg-white/10">
-          <div className="absolute inset-x-0 top-0 h-1/2 animate-scroll-line bg-[var(--color-accent)]" />
+          <div className="absolute inset-x-0 top-0 h-1/2 animate-scroll-line bg-[var(--color-primary)]" />
         </div>
       </div>
 
@@ -194,7 +195,7 @@ export default function CinematicHero() {
       <div
         className="pointer-events-none absolute inset-x-0 bottom-0 z-[15] h-36"
         style={{
-          background: 'linear-gradient(to top, #050505 0%, transparent 100%)',
+          background: 'linear-gradient(to top, var(--color-background) 0%, transparent 100%)',
         }}
       />
     </section>

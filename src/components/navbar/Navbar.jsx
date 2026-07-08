@@ -3,7 +3,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { HiMenu, HiX } from 'react-icons/hi'
 import { NAV_LINKS } from '@/data/navigation'
-import { SITE } from '@/constants'
+import BrandLogo from '@/components/common/BrandLogo'
 import { cn } from '@/lib/utils'
 
 export default function Navbar() {
@@ -33,9 +33,7 @@ export default function Navbar() {
     >
       <nav className="container-custom flex h-[var(--header-height)] items-center justify-between">
         <Link to="/" className="focus-ring group">
-          <span className="font-display text-xl font-semibold tracking-tight md:text-2xl">
-            {SITE.name}
-          </span>
+          <BrandLogo className="text-xl font-semibold tracking-tight md:text-2xl" />
           <span className="mt-0.5 block text-[10px] uppercase tracking-[0.25em] text-[var(--color-accent)] opacity-0 transition-opacity group-hover:opacity-100">
             Kerala
           </span>

@@ -55,7 +55,7 @@ export default function Menu() {
                         alt={item.name}
                         className="transition-transform duration-700 group-hover:scale-110"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#050505]/80 via-transparent to-transparent" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-background)]/80 via-transparent to-transparent" />
                       <span className="absolute bottom-4 right-4 font-display text-xl font-semibold text-[var(--color-accent)]">
                         {item.price}
                       </span>

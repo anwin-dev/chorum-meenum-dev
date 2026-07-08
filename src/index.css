@@ -59,7 +59,31 @@
   }
 
   ::selection {
-    background: var(--color-accent);
-    color: var(--color-background);
+    background: var(--color-primary);
+    color: var(--color-primary-foreground);
+  }
+
+  /* Brand scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-background);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, var(--color-primary-hover) 0%, var(--color-secondary-hover) 100%);
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-primary-muted) var(--color-background);
   }
 }

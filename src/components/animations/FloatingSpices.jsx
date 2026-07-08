@@ -17,12 +17,13 @@ export default function FloatingSpices({ className }) {
       {SPICES.map((spice, i) => (
         <span
           key={i}
-          className="absolute rounded-full bg-[var(--color-accent)] opacity-20 animate-float"
+          className="absolute rounded-full opacity-20 animate-float"
           style={{
             left: spice.x,
             top: spice.y,
             width: spice.size,
             height: spice.size,
+            background: i % 2 === 0 ? 'var(--color-primary)' : 'var(--color-secondary)',
             animationDelay: `${spice.delay}s`,
             animationDuration: `${4 + i * 0.5}s`,
           }}

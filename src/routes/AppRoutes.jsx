@@ -18,7 +18,7 @@ function PageLoader() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-[var(--color-background)]">
       <div className="text-center">
-        <div className="mx-auto h-8 w-8 animate-spin rounded-full border-2 border-[var(--color-border)] border-t-[var(--color-accent)]" />
+        <div className="mx-auto h-8 w-8 animate-spin rounded-full border-2 border-[var(--color-border)] border-t-[var(--color-primary)]" />
         <p className="mt-4 text-xs uppercase tracking-[0.2em] text-[var(--color-muted)]">Loading</p>
       </div>
     </div>

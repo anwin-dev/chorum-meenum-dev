@@ -1,6 +1,7 @@
 import gsap from 'gsap'
+import { BRAND_PARTS } from '@/data/brandLogo'
 
-export const BRAND_WORDS = 'CHORUM MEENUM'.split(' ')
+export const BRAND_WORDS = BRAND_PARTS
 
 export const TAGLINES = [
   'Authentic Kerala Meals.',
@@ -24,7 +25,7 @@ export function buildHeroTimeline(refs) {
   if (brandWords?.length) {
     tl.fromTo(
       brandWords,
-      { opacity: 0, y: 56, scale: 0.92, letterSpacing: '0.2em', filter: 'blur(12px)' },
+      { opacity: 0, y: 56, scale: 0.92, letterSpacing: '0.12em', filter: 'blur(12px)' },
       {
         opacity: 1,
         y: 0,

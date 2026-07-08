@@ -42,7 +42,7 @@ export default function HeroSpotlight({ className }) {
       className={cn('pointer-events-none absolute inset-0 z-[15]', className)}
       style={{
         background:
-          'radial-gradient(500px circle at var(--mx,50%) var(--my,50%), rgba(214,167,78,0.07), transparent 65%)',
+          'radial-gradient(500px circle at var(--mx,50%) var(--my,50%), rgba(234,219,33,0.08), transparent 65%)',
       }}
     />
   )

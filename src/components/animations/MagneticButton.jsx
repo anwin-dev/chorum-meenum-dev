@@ -16,10 +16,13 @@ export default function MagneticButton({
 
   const variants = {
     primary:
-      'bg-[var(--color-accent)] text-[var(--color-accent-foreground)] hover:shadow-[0_0_40px_rgba(214,167,78,0.3)]',
+      'bg-[var(--color-primary)] text-[var(--color-primary-foreground)] hover:bg-[var(--color-primary-hover)] active:bg-[var(--color-primary-active)] hover:shadow-[var(--shadow-primary)]',
+    secondary:
+      'bg-[var(--color-secondary)] text-[var(--color-secondary-foreground)] hover:bg-[var(--color-secondary-hover)] active:bg-[var(--color-secondary-active)] hover:shadow-[var(--shadow-secondary)]',
     outline:
-      'border border-[var(--color-accent)]/40 text-[var(--color-foreground)] hover:border-[var(--color-accent)] hover:bg-[var(--color-accent)]/10',
-    ghost: 'text-[var(--color-secondary)] hover:text-[var(--color-accent)]',
+      'border border-[var(--color-primary)]/40 text-[var(--color-foreground)] hover:border-[var(--color-primary)] hover:bg-[var(--color-primary)]/10 hover:shadow-[0_0_30px_rgba(234,219,33,0.15)]',
+    ghost:
+      'text-[var(--color-cream)] hover:text-[var(--color-primary)]',
   }
 
   const handleMouseMove = (e) => {
@@ -36,7 +39,7 @@ export default function MagneticButton({
   }
 
   const classes = cn(
-    'focus-ring relative inline-flex items-center justify-center overflow-hidden rounded-full px-8 py-4 text-sm font-medium uppercase tracking-[0.15em] transition-shadow duration-500 gpu',
+    'focus-ring relative inline-flex items-center justify-center overflow-hidden rounded-full px-8 py-4 text-sm font-medium uppercase tracking-[0.15em] transition-all duration-500 gpu',
     variants[variant],
     className,
   )

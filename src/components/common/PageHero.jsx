@@ -8,7 +8,7 @@ export default function PageHero({ label, title, description, className }) {
         className,
       )}
     >
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(214,167,78,0.08)_0%,transparent_60%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(234,219,33,0.08)_0%,transparent_60%)]" />
       <div className="container-custom relative">
         {label && (
           <p className="mb-4 text-xs font-medium uppercase tracking-[0.3em] text-[var(--color-accent)]">

@@ -13,7 +13,7 @@ export default function Home() {
       <CinematicHero />
 
       <section className="section-padding relative overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(214,167,78,0.05)_0%,transparent_70%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(234,219,33,0.05)_0%,transparent_70%)]" />
         <div className="container-custom relative">
           <ScrollReveal>
             <p className="text-xs font-medium uppercase tracking-[0.3em] text-[var(--color-accent)]">
@@ -42,7 +42,7 @@ export default function Home() {
                   alt="Fresh Kerala seafood preparation"
                   className="scale-105 hover:scale-110"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#050505]/60 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-background)]/60 to-transparent" />
               </div>
             </ScrollReveal>
             <div>
@@ -76,7 +76,7 @@ export default function Home() {
           <ScrollReveal delay={0.3}>
             <div className="relative mx-auto mt-16 aspect-[16/9] max-w-4xl overflow-hidden rounded-2xl">
               <LazyImage src={getHeroFramePath(160)} alt="Kerala Sadya feast" />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-background)] via-transparent to-transparent" />
             </div>
           </ScrollReveal>
           <div className="mt-12 flex justify-center">
@@ -121,7 +121,7 @@ export default function Home() {
               Get Directions
             </MagneticButton>
             <MagneticButton to={ROUTES.CONTACT} variant="outline">
-              Reserve a Table
+               a Table
             </MagneticButton>
           </div>
         </div>

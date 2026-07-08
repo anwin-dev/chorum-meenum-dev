@@ -18,7 +18,7 @@ export default function WhyChooseUs() {
             {WHY_CHOOSE.map((item, i) => (
               <ScrollReveal key={item.title} delay={i * 0.05} direction={i % 2 === 0 ? 'left' : 'right'}>
                 <div className="group flex gap-6 rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-8 transition-all duration-500 hover:border-[var(--color-accent)]/30 hover:golden-glow">
-                  <span className="font-display text-3xl font-bold text-[var(--color-accent)]/30 transition-colors group-hover:text-[var(--color-accent)]">
+                  <span className="font-display text-3xl font-bold text-[var(--color-primary)]/30 transition-colors group-hover:text-[var(--color-primary)]">
                     {String(i + 1).padStart(2, '0')}
                   </span>
                   <div>
